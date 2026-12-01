@@ -37,7 +37,6 @@ InvestoHub Hackathon winning Idea
 - FinTech app for Investor Relations teams to leverage their share registry to make informed decisions and predictions on how much Capital can be raised in a given period, based on shareholder metrics and high networth individuals
 - also see: [BartonHub](https://www.bartonhub.com) &nbsp;·&nbsp; Solo Developer &nbsp;·&nbsp; 
 Investor Relations demo center for ASX and LSE listed companies
-
 - React Native · TypeScript · ASX API 
 
 #### 🐻 [BarryAI](https://www.barryai.online) &nbsp;·&nbsp; Founder &amp; Strategic Lead
