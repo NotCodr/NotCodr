@@ -61,7 +61,7 @@ A social planning app with frictionless "two-tap" decisioning — built so group
 
 - 🎬 Pitch advanced to **MEC Student Startup Semi-Finals**
 - 💬 30+ user interviews, with validated product specs
-- 🚀 Applied to **Y Combinator · Antler · Startmate** (pre-seed, $500K target)
+- 🚀 Applied to **Y Combinator (pre-seed, $500K target)
 - 📐 Figma + React Native MVP, prepped for 100–500 usability sessions
 - 🤝 Iterative feedback from 6 MEC judges across 15–20 events
 - React Native · TypeScript · Supabase · Expo · SQL
@@ -74,7 +74,7 @@ Full-stack financial-analysis web app, built solo in 4 weeks. Replaces hours of 
 - 🌐 50,000+ global equities, single UI
 - 📈 6+ live KPIs computed from raw statements (EBITDA, EV, OCF, FCF, RoE, …)
 - 🎯 Psychographic onboarding → recommendations personalised by risk profile
-- 📡 "Investometer" — live Buy / Sell / Hold from 6 real-time market parameters
+- 📡 "Investometer," with live Buy / Sell / Hold from 6 real-time market parameters
 - ⚙️ Next.js · TypeScript · Tailwind · MongoDB · Vercel
 
 ---
@@ -84,7 +84,7 @@ A crypto market screener &amp; terminal with live feeds, streaming prices, and s
 
 - 📡 Live feeds + streaming trades · sub-second UI refresh
 - 📊 Momentum &amp; volatility discovery dashboard across **~18,900 cryptocurrencies**
-- 🔬 Deep-dive analytics — candlestick charts + on-chain trade prints, prioritised by risk/price KPIs
+- 🔬 Deep-dive analytics, candlestick charts + on-chain trade prints, prioritised by risk/price KPIs
 - 🛠️ Currently building solo
 
 ### Stack
@@ -93,7 +93,7 @@ A crypto market screener &amp; terminal with live feeds, streaming prices, and s
 
 <sub>DATA & AI</sub><br/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Anthropic-D4A27F?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
 
-<sub>SHIP</sub><br/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+<sub>DEPLOYMENT</sub><br/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
 
 ---
 
